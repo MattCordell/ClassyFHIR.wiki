@@ -1,4 +1,4 @@
-Initial developmenmt involved defining 8 "buckets"
+Initial development involved defining 8 "buckets"
 A little effort at disjointness is made, but not verified.
 
 |"Bucket"|ECL definition|
@@ -24,9 +24,13 @@ IDs used named below (and align closely with the "buckets"). The ECL really just
 * 399981008| Neoplasm and / or hamartoma(disorder) |
 * 106028002|Musculoskeletal finding (finding)|
 
-And arbitrary set of "problems" created 
-"heart murmur","oral candida", "mouth ulcer", "open femoral fracture", "acute anxiety", "hemilateral palsy"
+And arbitrary set of "problems" created
+"heart murmur","oral candida", "mouth ulcer", "open femoral fracture", "acute anxiety", "hemilateral" palsy"
 
-Analysis performed to see what bucket yield _some_ matches. The a score was attributed to the top match on each.
-This will be used to define the bucketing process
+Analysis performed to see what buckets yielded _some_ matches. Then a score was calculated for all the synonyms of the top match on each.
+This will be used to define the bucketing process.
+The results are detailed below.
+
+Generally, there was not a lot of spread in the results for the different methods. Initially, the lowest N-gram score will be used.
+
 
